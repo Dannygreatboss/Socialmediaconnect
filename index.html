@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beth Maddie Home</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", "Poppins", Arial, sans-serif;
+      background: radial-gradient(circle at top, #161616, #0d0d0d 70%);
+      color: #f5f5f5;
+      line-height: 1.5;
+    }
+
+    header {
+      background: rgba(30, 30, 30, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: 0.5px;
+    }
+
+    header nav a {
+      color: #bbb;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 15px;
+      transition: color 0.3s;
+    }
+
+    header nav a:hover {
+      color: #fff;
+    }
+
+    .banner {
+      background: url("IMG-20251005-WA0015.jpg") no-repeat center center;
+      background-size: cover;
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      padding: 24px;
+      margin-top: -50px;
+      position: relative;
+    }
+
+    .profile img {
+      width: 95px;
+      height: 95px;
+      border-radius: 50%;
+      border: 4px solid #0f0f0f;
+      box-shadow: 0 0 12px rgba(255, 255, 255, 0.15);
+      object-fit: cover;
+      margin-right: 18px;
+      transition: transform 0.3s ease;
+    }
+
+    .profile img:hover {
+      transform: scale(1.05);
+    }
+
+    .profile-info h2 {
+      font-size: 19px;
+      font-weight: 600;
+    }
+
+    .profile-info p {
+      color: #ccc;
+      font-size: 14px;
+      margin: 3px 0;
+    }
+
+    .desc {
+      color: #f9f9f9;
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    .stats {
+      display: flex;
+      gap: 16px;
+      margin-top: 8px;
+      font-size: 13.5px;
+      color: #aaa;
+    }
+
+    .actions {
+      padding: 0 24px;
+      text-align: center;
+    }
+
+    .subscribe-btn {
+      background: linear-gradient(135deg, #e76a3d, #c5562f);
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 14px;
+      width: 100%;
+      margin-bottom: 10px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(231, 106, 61, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    .subscribe-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(231, 106, 61, 0.6);
+    }
+
+    .request-btn {
+      background: #1e1e1e;
+      border: 1px solid #333;
+      border-radius: 8px;
+      color: #fff;
+      font-weight: 500;
+      font-size: 15px;
+      padding: 14px;
+      width: 100%;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .request-btn:hover {
+      background: #2a2a2a;
+      border-color: #444;
+    }
+
+    .quick-actions {
+      display: flex;
+      justify-content: space-around;
+      padding: 18px 24px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .quick-actions button {
+      background: #1b1b1b;
+      border: 1px solid #2c2c2c;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s ease;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    }
+
+    .quick-actions button:hover {
+      background: #2d2d2d;
+      transform: scale(1.05);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+    }
+
+    footer {
+      background: #151515;
+      border-top: 1px solid #2b2b2b;
+      padding: 18px 24px;
+      font-size: 14px;
+      color: #bbb;
+      letter-spacing: 0.3px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      header nav {
+        margin-top: 8px;
+      }
+
+      .profile {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile img {
+        margin-bottom: 12px;
+      }
+
+      .quick-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .quick-actions button {
+        width: 100%;
+      }
+
+      .desc {
+        font-size: 13.5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Ladia Mandy Home</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Gallery</a>
+    </nav>
+  </header>
+
+  <div class="banner">Money makes me cum</div>
+
+  <section class="profile">
+    <img src="IMG-20251005-WA0014.jpg" alt="Profile Picture" />
+    <div class="profile-info">
+      <h2>Ladia Mandy</h2>
+      <p>@sweettai · Last seen: 9 hours ago</p>
+      <p class="desc">
+        Hi 🥰 I will be posting daily content, vlogs, and answering some questions for you all! I respond to all messages ❤️
+      </p>
+      <div class="stats">
+        <span><strong>3.8K</strong> likes</span>
+        <span><strong>177.7K</strong> views</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="actions">
+    <button class="subscribe-btn" onclick="payWithPayPal()">Subscribe for $100/weekly</button>
+    <button class="request-btn" onclick="makeRequest()">Make a request</button>
+  </section>
+
+  <section class="quick-actions">
+    <button onclick="sendTip()">💲 Tip</button>
+    <button onclick="sendMessage()">✉️ Message</button>
+    <button onclick="callUser()">📞 Call</button>
+    <button>EN</button>
+  </section>
+
+  <footer>
+    <p>name: Trimmerman Chris</p>
+    <p>Status: Saved</p>
+  </footer>
+
+  <script>
+    function payWithPayPal() {
+      // Direct PayPal payment link — replace with your own
+      const paypalURL = "https://www.paypal.com/ncp/payment/yourpaypalpaymentid";
+      window.open(paypalURL, "_blank");
+    }
+
+    function makeRequest() {
+      alert("📬 Request form will open soon.");
+    }
+    function sendTip() {
+      alert("💸 Tip sent successfully!");
+    }
+    function sendMessage() {
+      alert("✉️ Messaging feature coming soon.");
+    }
+    function callUser() {
+      alert("📞 Call feature not available yet.");
+
+       
+    }
+
+    function copyPaypal() {
+      const tag = document.querySelector(".paypal-tag").innerText;
+      navigator.clipboard.writeText(tag);
+      alert("✅ PayPal link copied: " + tag);
+    }
+  </script>
+</body>
+</html>
+v
